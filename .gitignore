@@ -1,0 +1,4 @@
+ksearch
+*.o
+logs/
+empty_logs/
